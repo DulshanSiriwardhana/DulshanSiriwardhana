@@ -1,437 +1,411 @@
 # Dulshan Siriwardhana
 
-**Software Engineer | Full-Stack Developer | Computer Engineering Graduate**
+**Software Engineer | Full-Stack Developer | Enterprise Systems Engineering**
 
 [Portfolio](https://dulshansiriwardhana.live) · [LinkedIn](https://linkedin.com/in/dulshansiriwardhana) · [GitHub](https://github.com/DulshanSiriwardhana) · [Medium](https://medium.com/@dulshansiriwardhanaofficial)
 
 ---
 
-## About Me
+## 01. Professional Profile
 
-I am a software engineer and Computer Engineering graduate from the University of Ruhuna, Sri Lanka.
+Computer Engineering graduate and software engineer specializing in full-stack application development, enterprise software architecture, and integrated business management systems.
 
-My work focuses on designing and developing scalable software solutions that address real-world business and operational challenges.
+Focused on engineering scalable, reliable, and maintainable software solutions that address complex operational requirements. Experienced in developing complete software platforms, from business analysis and database architecture to backend engineering, frontend development, deployment, and operational integration.
 
-I specialize in full-stack development, enterprise software engineering, multi-tenant SaaS platforms, real-time systems, and cloud-based applications.
+My engineering interests span multi-tenant SaaS architecture, enterprise resource planning, real-time distributed systems, cloud infrastructure, artificial intelligence, and blockchain technologies.
 
-I combine software engineering with practical business experience to develop integrated digital solutions for commercial laundry, hospitality, and enterprise operations.
+I place particular emphasis on connecting software engineering with practical business requirements, transforming operational processes into integrated digital systems.
+
+## 02. Core Engineering Domains
+
+| Domain | Areas of Focus |
+|---|---|
+| Enterprise Software | ERP, business management platforms, workflow automation |
+| Full-Stack Engineering | Frontend architecture, backend development, API integration |
+| SaaS Architecture | Multi-tenancy, tenant isolation, access control, subscription models |
+| Backend Engineering | API design, business logic, database integration |
+| Distributed Systems | Real-time communication, service integration, synchronization |
+| Database Engineering | Relational modeling, data integrity, query optimization |
+| Cloud & DevOps | Infrastructure, containerization, CI/CD, deployment automation |
+| Emerging Technologies | AI, machine learning, blockchain, IoT |
 
 ---
 
-## Featured Projects
+## 03. Selected Software Projects
 
-### 01. Love Laundry – Official Website
+### 03.1 Love Laundry Ecosystem
+
+**Enterprise Laundry Management and Digital Operations Platform**
+
+An integrated software ecosystem developed to digitize commercial laundry operations and establish a connected operational environment between laundries, hotels, shops, and customers.
+
+The ecosystem combines multiple applications and specialized services under a unified business architecture.
+
+**A. Love Laundry – Business Website**
 
 [Visit Website](https://lovelaundry-shop-app.vercel.app)
 
-A customer-facing digital platform developed for Love Laundry, a commercial laundry and dry-cleaning business in Sri Lanka.
+A customer-facing digital platform presenting laundry and dry-cleaning services and supporting the business's digital presence.
 
-The website provides a professional digital presence and introduces customers to the company's services.
+**B. Laundry Manager – Internal Management Platform**
 
-**Key Features**
+[Access Platform](https://lovelaundry-manager.vercel.app)
 
-- Responsive business website
-- Laundry and dry-cleaning service presentation
-- Customer engagement
-- Business information management
-- Integration with the broader Love Laundry ecosystem
+An enterprise management application designed to centralize commercial laundry operations.
 
-**Technology:** React, Vite, JavaScript, Vercel
+Key functional areas:
 
----
-
-### 02. Laundry Manager – Enterprise Management Platform
-
-[Open Platform](https://lovelaundry-manager.vercel.app)
-
-A comprehensive enterprise management platform designed to digitize and automate commercial laundry operations.
-
-The platform integrates customer management, financial operations, hotel services, shop administration, and linen management into a unified business ecosystem.
-
-**Core Modules**
-
-- Multi-tenant administration
-- Customer management
-- User and role management
+- Customer and account management
+- Laundry order processing
 - Point of Sale (POS)
-- Laundry order management
-- Quotation generation
-- Invoice and payment management
-- Outstanding balance tracking
-- Hotel and shop management
-- Linen management
-- Business reports and analytics
-- Operational workflow automation
-- Role-based access control
+- Quotation management
+- Invoicing and payment processing
+- Outstanding balance management
+- Hotel and shop administration
+- Operational management
+- Linen inventory integration
+- Business reporting and analytics
+- Role-based user management
+- Tenant-specific administration
 
-**Engineering Focus**
+**C. Linen Management and Tracking Platform**
 
-- Multi-tenant architecture
-- Tenant-specific data isolation
-- Real-time data synchronization
-- Modular backend services
-- Automated deployment
-- Scalable business workflows
+[Access Hotel Portal](https://hotels-manager-amber.vercel.app)
 
-**Technology:** React, Vite, Python, FastAPI, PostgreSQL, Docker, AWS, Nginx, GitHub Actions, WebSockets
+A specialized system connecting hotel linen operations with laundry processing and delivery workflows.
 
----
+Key functional areas:
 
-### 03. Love Laundry – Linen Management and Tracking
-
-[Open Hotel Portal](https://hotels-manager-amber.vercel.app)
-
-An integrated linen management and tracking ecosystem designed to connect commercial laundry businesses with hotels and hospitality establishments.
-
-The system focuses on improving linen accountability, operational visibility, and coordination between laundry and hotel teams.
-
-**Core Features**
-
-- Hotel-specific linen inventories
+- Hotel-specific linen inventory
 - QR-based linen identification
-- Linen collection and delivery tracking
-- Laundry-side scanning workflows
-- Hotel-side scanning workflows
+- Collection and delivery management
+- Laundry-side scanning
+- Hotel-side scanning
 - Linen movement history
-- Linen lifecycle monitoring
+- Lifecycle monitoring
 - Missing and overdue linen alerts
-- Hotel-specific billing
-- Operational reporting
-- Multi-tenant hotel administration
+- Hotel-specific reporting and billing
 - RFID integration planning
 
-**Engineering Focus**
+**Engineering and Architecture**
 
-- Real-time linen tracking
-- Distributed scanning workflows
-- Event-driven data synchronization
-- Hotel and laundry integration
-- Multi-tenant data management
+- Multi-tenant application architecture
+- Tenant-specific access boundaries
+- Integrated frontend and backend services
+- Real-time communication and synchronization
+- Database-driven operational workflows
+- Centralized user and permission management
+- Automated deployment pipelines
 
-**Technology:** React, Python, FastAPI, PostgreSQL, WebSockets, QR Technology
+**Technology Stack**
+
+`React` `Vite` `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `AWS EC2` `Nginx` `GitHub Actions` `WebSockets`
 
 ---
 
-### 04. Hospitality Plus – Hospitality ERP Platform
+### 03.2 Hospitality Plus
 
-A modular enterprise resource planning platform currently under development.
+**Integrated Hospitality Management and ERP Platform**
 
-Hospitality Plus is designed to integrate hotel, resort, villa, restaurant, financial, and administrative operations within a unified multi-tenant SaaS ecosystem.
+A modular hospitality ERP initiative designed to connect business administration and operational workflows across hotels, resorts, villas, restaurants, and related hospitality operations.
 
-**Planned Modules**
+The platform is being developed around a unified multi-tenant architecture, allowing different organizations and properties to operate independently while sharing a centralized platform infrastructure.
+
+**Functional Architecture**
 
 - Organization and property management
-- Hotel operations
-- Restaurant management
-- Financial management
-- Accounting and billing
-- Inventory management
-- Laundry operations
-- Employee management
-- User and permission management
-- Multi-property administration
-- Reporting and business analytics
+- Hotel operations management
+- Restaurant and food service management
+- Financial management and accounting
+- Inventory and procurement
+- Employee and workforce management
+- Laundry management integration
+- Customer and supplier management
+- Quotations and commercial operations
+- Reporting and business intelligence
+- Tenant administration and user permissions
 - SaaS subscription management
 
-**Architecture**
+**Engineering Priorities**
 
-- Multi-tenant SaaS architecture
-- Modular business services
-- Centralized administration
-- Role-based access control
-- Tenant-specific permissions
+- Modular and extensible architecture
+- Organization-level and property-level administration
+- Secure tenant isolation
+- Granular role-based access control
 - Integrated financial workflows
-- API-driven communication
-- Scalable database architecture
+- Interconnected business modules
+- Consistent data management
+- Scalable SaaS infrastructure
 
-**Project Status:** In Development
+**Project Stage:** Development
 
 ---
 
-### 05. BEYOND Software Creation
+### 03.3 BEYOND Software Creation
 
-[Visit BEYOND](https://beyond.lk)
+**Software Engineering and Digital Innovation**
 
-A software engineering and digital innovation initiative focused on developing advanced technology solutions for businesses in Sri Lanka and international markets.
+[Visit Website](https://beyond.lk)
 
-**Areas of Development**
+A software engineering initiative focused on designing and developing advanced digital solutions for established businesses and emerging technology requirements.
 
-- Enterprise software engineering
+The initiative focuses on combining software engineering, modern infrastructure, and applied research to develop practical technology products.
+
+**Engineering Areas**
+
+- Enterprise software development
 - Custom business management systems
-- Web application development
-- Mobile application development
+- Web and mobile application engineering
 - Artificial intelligence and automation
-- Cloud solutions
-- SaaS platforms
-- IoT integrations
+- Cloud infrastructure and services
+- SaaS product development
+- API engineering and system integration
 - Data analytics and business intelligence
-- API development and system integration
-- Digital transformation
+- Internet of Things
+- Cybersecurity
+- Software modernization
 - Research and development
 
-**Engineering Focus**
+**Development Philosophy**
 
-- Scalable software ecosystems
-- Enterprise architecture
-- Intelligent business automation
-- Modern user experiences
-- Cloud-native application development
+Build intelligent, maintainable, and scalable software ecosystems that extend beyond individual applications.
 
 ---
 
-### 06. DeedLink Platform
+### 03.4 DeedLink
 
-[GitHub Profile](https://github.com/DulshanSiriwardhana)
+**Blockchain-Based Digital Agreement Platform**
 
-A decentralized application exploring blockchain-based digital agreements and smart contract integration.
+[GitHub](https://github.com/DulshanSiriwardhana)
 
-**Engineering Highlights**
+A decentralized application concept focused on bridging traditional digital agreements with blockchain-based verification and immutability.
 
-- Solidity smart contracts
-- Blockchain-based agreement workflows
-- Ethereum Virtual Machine integration
+**Engineering Components**
+
+- Solidity smart contract development
+- Ethereum Virtual Machine compatibility
 - Decentralized application architecture
-- Web3 wallet integration
-- Blockchain transaction management
 - Smart contract interaction
+- Web3 authentication and wallet integration
+- Typed frontend application architecture
 
-**Technology:** Solidity, React, TypeScript, Vite, Ethers.js
+**Technology Stack**
+
+`Solidity` `React` `TypeScript` `Vite` `Ethers.js`
 
 ---
 
-### 07. CyberHex Engine
+### 03.5 CyberHex Engine
+
+**Custom Neural Network and Machine Learning Engine**
 
 [View Repository](https://github.com/DulshanSiriwardhana/CyberHex)
 
-A neural network and machine learning engine developed from scratch using C++, with a real-time visualization dashboard.
+A neural network implementation developed using C++, exploring the mathematical and computational foundations of machine learning without relying on external machine learning frameworks for the core engine.
 
-The project explores the mathematical foundations of neural networks, low-level memory management, and high-performance computational architecture.
-
-**Engineering Highlights**
+**Engineering Components**
 
 - Custom neural network architecture
-- Dense neural network layers
+- Dense computational layers
 - Forward propagation
 - Backpropagation
 - ReLU and Sigmoid activation functions
 - Custom matrix operations
-- Low-level memory management
-- Real-time training visualization
-- WebSocket-based training metrics
-- React-based monitoring dashboard
+- Memory management
+- Training performance monitoring
+- WebSocket-based metrics streaming
+- React-based visualization dashboard
 
-**Technology:** C++, React, WebSockets
+**Technology Stack**
 
----
-
-## Technical Skills
-
-### Programming Languages
-
-- Python
-- TypeScript
-- JavaScript
-- C++
-- C
-- Java
-- C#
-- Solidity
-
-### Frontend Development
-
-- React
-- Vite
-- Next.js
-- HTML5
-- CSS3
-- Tailwind CSS
-- Responsive Web Design
-- State Management
-
-### Backend Development
-
-- Python
-- FastAPI
-- Node.js
-- Express.js
-- RESTful APIs
-- WebSockets
-- SQLAlchemy
-- API Integration
-
-### Database Technologies
-
-- PostgreSQL
-- MongoDB
-- SQL
-- Relational Database Design
-- Database Optimization
-- Data Modeling
-
-### Cloud and DevOps
-
-- Amazon Web Services (AWS)
-- Amazon EC2
-- Docker
-- Nginx
-- GitHub Actions
-- CI/CD Pipelines
-- Vercel
-- Linux
-- Git
-
-### Software Architecture
-
-- Multi-Tenant SaaS Architecture
-- Enterprise Software Architecture
-- Modular Application Architecture
-- Microservices Architecture
-- Role-Based Access Control
-- Real-Time Distributed Systems
-- Event-Driven Architecture
-- Enterprise Resource Planning
-- Business Process Automation
-- Database Architecture
-- Full-Stack System Integration
-
-### Artificial Intelligence and Machine Learning
-
-- Neural Network Architecture
-- Machine Learning Fundamentals
-- Backpropagation
-- Matrix Operations
-- Custom AI Engine Development
-- AI-Powered Business Automation
-
-### Blockchain Development
-
-- Solidity
-- Ethereum
-- Smart Contracts
-- Web3 Integration
-- Decentralized Applications
+`C++` `React` `WebSockets`
 
 ---
 
-## Professional Experience
+### 03.6 BEYOND Security
 
-### Software Engineering and Business Systems Development
+**Security Engineering and Encryption Research**
 
-Developing integrated software solutions for commercial laundry and hospitality operations.
+An evolving security engineering project focused on developing an extensible environment for experimenting with encryption methods and data protection architectures.
 
-**Responsibilities and Experience**
+**Development Areas**
 
-- Full-stack enterprise application development
-- Business workflow analysis
-- Multi-tenant platform development
-- Database design and implementation
-- Backend API development
-- Cloud infrastructure deployment
-- Real-time system integration
-- Operational management
-- Business process automation
+- Custom encryption method integration
+- Pluggable encryption architecture
+- Decryption workflow management
+- Encryption compatibility
+- Secure backend development
+- Authentication and authorization
+- Security testing
+
+**Technology Stack**
+
+`Python` `FastAPI` `React` `SQLAlchemy` `PostgreSQL`
+
+---
+
+## 04. Professional Experience
+
+### Software Development and Business Systems Engineering
+
+**Love Laundry**
+
+Involved in both business operations and the development of an integrated software platform for commercial laundry management.
+
+The work combines practical operational knowledge with software engineering, enabling business requirements to be translated into functional digital solutions.
+
+Key areas of involvement:
+
+- Business process analysis
+- Operational workflow design
+- Enterprise application development
+- Full-stack system implementation
+- Database and API engineering
+- User and tenant management
+- Software deployment and maintenance
+- Business process digitization
 
 ### Software Engineering Internship
 
 Completed a six-month onsite software engineering internship, followed by five months of continued remote project collaboration while completing university studies.
 
-**Areas of Experience**
+Professional experience included:
 
 - Full-stack application development
 - Frontend engineering
 - Backend integration
-- Software development lifecycle
-- Collaborative software engineering
-- Version control and project maintenance
+- Collaborative software development
+- Application maintenance
+- Version control and development workflows
 
 ---
 
-## Education
+## 05. Technical Competencies
 
-### University of Ruhuna – Faculty of Engineering
+### Programming Languages
 
-**BSc (Hons) Engineering – Computer Engineering**
+| Language | Application Areas |
+|---|---|
+| Python | Backend engineering, automation, AI |
+| TypeScript | Typed frontend and application development |
+| JavaScript | Full-stack web development |
+| C++ | Computational systems and neural network development |
+| C | Systems programming fundamentals |
+| Java | Object-oriented application development |
+| C# | Application development |
+| Solidity | Smart contracts and blockchain applications |
 
-Second Class Upper Division
+### Application Development
 
-Sri Lanka
+| Area | Technologies |
+|---|---|
+| Frontend | React, Next.js, Vite, HTML, CSS, Tailwind CSS |
+| Backend | FastAPI, Node.js, Express.js |
+| API Development | REST APIs, WebSockets |
+| ORM | SQLAlchemy |
+| Databases | PostgreSQL, MongoDB, MySQL, SQLite |
+| State Management | React-based application state management |
 
----
+### Infrastructure and DevOps
 
-## Technical Writing
+| Area | Technologies |
+|---|---|
+| Cloud | AWS, Amazon EC2 |
+| Containers | Docker |
+| Web Infrastructure | Nginx |
+| CI/CD | GitHub Actions |
+| Deployment | Vercel, AWS EC2 |
+| Operating Systems | Linux |
+| Version Control | Git, GitHub |
 
-### Building Your First Ethereum Token Using Solidity
+### Software Architecture
 
-[Read Article on Medium](https://medium.com/@dulshansiriwardhanaofficial/building-your-first-ethereum-token-using-solidity-a-step-by-step-guide-ac64d9ffd949)
-
-A step-by-step technical guide to creating an Ethereum token using Solidity and smart contract development.
-
----
-
-## Current Focus
-
-- Enterprise software engineering
-- Multi-tenant SaaS platforms
-- Hospitality management systems
-- Commercial laundry automation
-- Distributed systems
-- Real-time application architecture
-- Artificial intelligence integration
-- Cloud-native software development
-- Advanced database engineering
-- Software performance optimization
-- Business process automation
-
----
-
-## Currently Exploring
-
-- Advanced distributed architectures
-- AI-powered enterprise applications
-- Scalable cloud infrastructure
-- High-performance computing
-- Advanced database optimization
-- Intelligent business automation
-- Modular enterprise ecosystems
-- Real-time data synchronization
-
----
-
-## Collaboration
-
-I am interested in collaborating on projects involving:
-
-- Enterprise software development
-- Full-stack engineering
-- SaaS product development
-- Artificial intelligence
-- Machine learning
-- Hospitality technology
-- Cloud-based business platforms
-- Blockchain applications
-- Open-source software
-- Distributed systems
+- Multi-tenant SaaS architecture
+- Modular application architecture
+- Enterprise system integration
+- Role-based access control
+- Database architecture and relational modeling
+- Distributed application concepts
+- Real-time communication
+- API-driven system design
+- Automated deployment architecture
 
 ---
 
-## Contact
+## 06. Education
 
-- Portfolio: [dulshansiriwardhana.live](https://dulshansiriwardhana.live)
-- LinkedIn: [Dulshan Siriwardhana](https://linkedin.com/in/dulshansiriwardhana)
-- GitHub: [DulshanSiriwardhana](https://github.com/DulshanSiriwardhana)
-- Medium: [Dulshan Siriwardhana](https://medium.com/@dulshansiriwardhanaofficial)
-- Company: [BEYOND Software Creation](https://beyond.lk)
+**University of Ruhuna**
 
----
+Faculty of Engineering
 
-## GitHub Statistics
+Bachelor of Science of Engineering Honours (BSc Hons)
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=DulshanSiriwardhana&show_icons=true&theme=default&hide_border=true)
+**Specialization:** Computer Engineering
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DulshanSiriwardhana&layout=compact&theme=default&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=DulshanSiriwardhana&theme=default&hide_border=true)
+**Academic Classification:** Second Class Upper Division
 
 ---
 
-**Engineering intelligent systems. Solving real-world problems.**
+## 07. Technical Writing and Knowledge Sharing
+
+**Building Your First Ethereum Token Using Solidity**
+
+[Read on Medium](https://medium.com/@dulshansiriwardhanaofficial/building-your-first-ethereum-token-using-solidity-a-step-by-step-guide-ac64d9ffd949)
+
+A technical article introducing Ethereum token development through Solidity and smart contract implementation.
+
+---
+
+## 08. Current Engineering Interests
+
+My current areas of technical exploration include:
+
+1. Scalable multi-tenant enterprise architecture.
+2. Distributed systems and real-time communication.
+3. Advanced database engineering and optimization.
+4. Cloud-native infrastructure and deployment automation.
+5. Artificial intelligence integration into enterprise software.
+6. Security engineering and extensible encryption architectures.
+7. High-performance computational systems.
+8. Integrated hospitality and business management ecosystems.
+
+---
+
+## 09. Collaboration and Professional Opportunities
+
+Interested in professional opportunities and technical collaborations involving:
+
+- Full-stack software engineering
+- Enterprise application development
+- SaaS architecture and engineering
+- Backend and API development
+- Distributed and real-time systems
+- Artificial intelligence and automation
+- Cloud infrastructure
+- Hospitality and business technology
+- Blockchain development
+- Research-driven software engineering
+
+---
+
+## 10. Professional Links
+
+| Platform | Link |
+|---|---|
+| Portfolio | https://dulshansiriwardhana.live |
+| LinkedIn | https://linkedin.com/in/dulshansiriwardhana |
+| GitHub | https://github.com/DulshanSiriwardhana |
+| Medium | https://medium.com/@dulshansiriwardhanaofficial |
+| BEYOND Software Creation | https://beyond.lk |
+
+---
+
+<div align="center">
+
+**Dulshan Siriwardhana**
+
+Software Engineer · Full-Stack Developer · Computer Engineering Graduate
+
+*Engineering reliable systems. Building intelligent solutions. Transforming business through technology.*
+
+</div>

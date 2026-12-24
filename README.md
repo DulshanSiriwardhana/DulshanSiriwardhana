@@ -1,8 +1,21 @@
+
 # Dulshan Siriwardhana
 
 **Software Engineer | Full-Stack Developer | Systems Developer**
 
-Computer Engineering graduate from the University of Ruhuna, specializing in building scalable software systems, enterprise applications, and technology-driven business solutions.
+Computer Engineering graduate from the University of Ruhuna, specializing in scalable software systems, enterprise applications, and technology-driven business solutions.
+
+---
+
+## GitHub Committer Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DulshanSiriwardhana&theme=github-compact&hide_border=true" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DulshanSiriwardhana&hide_border=true&theme=default" />
+</p>
 
 ---
 
@@ -12,6 +25,7 @@ Computer Engineering graduate from the University of Ruhuna, specializing in bui
 - Second Class Upper Division, University of Ruhuna
 - Interested in enterprise software, artificial intelligence, cloud computing, and system architecture.
 - Experienced in developing full-stack applications and business management platforms.
+- Passionate about transforming complex business requirements into practical software solutions.
 
 ---
 
@@ -31,30 +45,52 @@ Computer Engineering graduate from the University of Ruhuna, specializing in bui
 ## Featured Projects
 
 ### Love Laundry Management System
-A comprehensive laundry management platform integrating business operations, billing, inventory, linen tracking, and hotel management.
+
+A comprehensive enterprise laundry management platform integrating business operations, billing, inventory, linen tracking, and hotel management.
+
+**Core Technologies:** React, FastAPI, PostgreSQL, Docker, AWS
 
 ### Hospitality Plus
+
 A modular hospitality ERP platform designed for hotel operations, financial management, accounting, and business administration.
 
 ### BEYOND Software Creation
+
 A software engineering initiative focused on enterprise applications, innovative digital products, and advanced technology solutions.
 
 ### DeedLink
+
 A digital platform focused on streamlining property-related processes and information management.
 
 ### CyberHex Engine
+
 A research-oriented software engineering project exploring advanced computational technologies.
 
 ### BEYOND Security
+
 A security-focused software platform exploring cybersecurity and data protection technologies.
 
 ---
 
 ## Professional Experience
 
-- Software Engineering Internship – 6 months onsite
-- Continued Software Development Collaboration – 5 months remotely
-- Management and Software Development – Love Laundry
+### Software Engineering Internship
+
+- 6 months of onsite professional experience.
+- Full-stack application development.
+- Collaborative software engineering and system implementation.
+
+### Software Development Collaboration
+
+- 5 months of continued remote development collaboration.
+- Feature development and application maintenance.
+
+### Management and Software Development – Love Laundry
+
+- Business operations and management.
+- Enterprise software development.
+- Digital transformation of business processes.
+- Laundry and linen management system development.
 
 ---
 
@@ -63,10 +99,6 @@ A security-focused software platform exploring cybersecurity and data protection
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DulshanSiriwardhana&show_icons=true&hide_border=true&theme=default" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DulshanSiriwardhana&layout=compact&hide_border=true&theme=default" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DulshanSiriwardhana&hide_border=true&theme=default" />
 </p>
 
 ---
@@ -78,6 +110,8 @@ A security-focused software platform exploring cybersecurity and data protection
 - Artificial Intelligence and Automation
 - Cloud Infrastructure
 - Business Process Digitalization
+- Distributed Systems
+- Full-Stack Application Development
 
 ---
 
@@ -87,4 +121,6 @@ A security-focused software platform exploring cybersecurity and data protection
 
 ---
 
-*Building scalable systems. Engineering practical solutions.*
+<p align="center">
+  <strong>Building scalable systems. Engineering practical solutions.</strong>
+</p>
